@@ -1,0 +1,25 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/payment-gateway",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$.[?($.cardToken == '2222')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "id": "76e60cbb-373b-4101-83af-4a2a89e4019d",
+      "cardToken": "2222",
+      "basePrice": {
+        "currency": "GBP",
+        "amount": "15.00"
+      }
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+networks:
+  immfly:
+    name: immfly
+
+services:
+  java:
+    networks:
+      - immfly
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+  payment:
+    container_name: payment-gateway
+    networks:
+      - immfly
+    build:
+      context: payment/resources
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8080"

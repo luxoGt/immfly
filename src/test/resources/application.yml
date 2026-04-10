@@ -1,0 +1,30 @@
+app:
+  httpClient:
+    responseTimeout: 5
+    connectionTimeOut: 10
+    paymentGateway:
+      url: http://${wiremock.url}:${wiremock.port}/api/v1/payment-gateway
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE;MODE=PostgreSQL
+    driver-class-name: org.h2.Driver
+    username: "sa"
+    password: ""
+    hikari:
+      maximum-pool-size: 2
+  jpa:
+    generate-ddl: false
+    show-sql: true
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true
+    hibernate:
+      ddl-auto: none
+  flyway:
+    locations: classpath:db/migration
+wiremock:
+  url: localhost
+  port: 9000
+

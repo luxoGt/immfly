@@ -1,0 +1,59 @@
+### GET categories
+GET http://localhost:8080/api/v1/categories
+
+### GET products by category
+GET http://localhost:8080/api/v1/products?categoryId=0bcb538e-9252-4381-b0e2-7f0d98a5ebea
+
+### GET product by id
+GET http://localhost:8080/api/v1/products/d177b038-9393-4a7d-b304-e98f3c9d87f5
+
+### POST payment gateway
+POST http://localhost:8081/api/v1/payment-gateway
+Content-Type: application/json
+
+{
+    "cardToken": "2222"
+}
+
+### Create order
+POST http://localhost:8080/api/v1/orders
+Content-Type: application/json
+
+{
+  "productIds": [
+    "d177b038-9393-4a7d-b304-e98f3c9d87f5",
+    "a7bd8168-ec4b-4680-b512-e4ab2fc809f2"
+  ],
+  "buyerDetailsDto": {
+    "email": "comprador2@example.com",
+    "seatLetter": "C",
+    "seatNumber": "12"
+  }
+}
+
+
+
+### Cancel order
+PUT http://localhost:8080/api/v1/orders/0c711b06-8e29-4b2b-a0ec-bcb460c5c3d8/cancel
+Content-Type: application/json
+
+### Edit order
+PUT http://localhost:8080/api/v1/orders/33b48c4d-edae-4607-b187-1ab9a100f4e7
+Content-Type: application/json
+
+{
+  "productIds": [
+    "d177b038-9393-4a7d-b304-e98f3c9d87f5"
+  ],
+  "email": "an-email@gmail.com"
+}
+
+### Finish order
+PUT http://localhost:8080/api/v1/orders/33b48c4d-edae-4607-b187-1ab9a100f4e7/finish
+Content-Type: application/json
+
+{
+    "cardToken": "2222",
+    "gateway": "Stripe"
+ }
+

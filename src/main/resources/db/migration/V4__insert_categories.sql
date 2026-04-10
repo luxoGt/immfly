@@ -1,0 +1,6 @@
+INSERT INTO categories (id, name, parent_id, create_date_time, update_date_time, version) VALUES ('d447cc23-2821-4102-8c80-1adc62acf2ad', 'Meal', null, current_date, current_date, 0);
+INSERT INTO categories (id, name, parent_id, create_date_time, update_date_time, version) VALUES ('889d9feb-085d-400e-bb04-ea73c99a716c', 'Entertainment', null, current_date, current_date, 0);
+INSERT INTO categories (id, name, parent_id, create_date_time, update_date_time, version) VALUES ('56604413-7e25-4556-92d1-870f55caf6d7', 'Breakfast', 'd447cc23-2821-4102-8c80-1adc62acf2ad', current_date, current_date, 0);
+INSERT INTO categories (id, name, parent_id, create_date_time, update_date_time, version) VALUES ('0bcb538e-9252-4381-b0e2-7f0d98a5ebea', 'Lunch', 'd447cc23-2821-4102-8c80-1adc62acf2ad', current_date, current_date, 0);
+INSERT INTO categories (id, name, parent_id, create_date_time, update_date_time, version) VALUES ('063bf00e-9ac7-40ea-a29f-f69c4e241730', 'Movie', '889d9feb-085d-400e-bb04-ea73c99a716c', current_date, current_date, 0);
+INSERT INTO categories (id, name, parent_id, create_date_time, update_date_time, version) VALUES ('9d5b9ee1-a776-45aa-b0f3-ee462233045f', 'Games', '889d9feb-085d-400e-bb04-ea73c99a716c', current_date, current_date, 0);

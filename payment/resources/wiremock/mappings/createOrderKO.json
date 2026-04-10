@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/v1/payment-gateway",
+    "bodyPatterns": [
+      {
+        "contains": "\"cardToken\": \"1111\""
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "jsonBody": {
+      "error": "Insufficient funds for cardToken 1111."
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
